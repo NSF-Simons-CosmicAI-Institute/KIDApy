@@ -1,3 +1,12 @@
+## Author
+
+Arjun Vijaywargiya
+
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5391--5560-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-5391-5560)
+The University of Texas at Austin
+
+---
+
 # Gas-phase KIDA parser and solver
 
 Modules for building and integrating gas-phase astrochemical reaction networks from KIDA-format input files.
@@ -276,14 +285,6 @@ python examples/nelson_point.py
 python examples/nelson_tracer.py
 python examples/nelson_shielding.py
 ```
-
----
-
-## Author
-
-Arjun Vijaywargiya
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5391--5560-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-5391-5560)
-The University of Texas at Austin
 
 ---
 
