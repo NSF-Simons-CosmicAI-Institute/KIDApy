@@ -1,9 +1,9 @@
 ## Author
 
-Arjun Vijaywargiya
+Arjun Vijaywargiya (The University of Texas at Austin)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5391--5560-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-5391-5560)
-The University of Texas at Austin
+
 
 ---
 
