@@ -3,18 +3,20 @@ H2 and CO self-shielding of the FUV photodissociation rates.
 
 Port of MAGICKAL_lite's ``ml_shield.f`` (INITSS / H2SHIELD / COSHIELD) and the ``COLSET`` column-density prescription in ``ml_physcon.f``.
 
-The rate is written as the unattenuated rate times a set of dimensionless shielding factors theta <= 1:
+With pd_fac=False (assuming unattenuated uv_flux):
 
     k(H2) = alpha * uv_flux * exp(-gamma*Av) * theta_H2(N_H2)
-
     k(CO) = alpha * uv_flux * exp(-gamma*Av) * theta_CO(N_CO) * theta_H2CO(N_H2)
 
-theta_H2 is H2 self-shielding; theta_CO is CO self-shielding; theta_H2CO is shielding of the CO bands by overlapping H2 Lyman-Werner lines. 
 
-All three are tabulated in ``networks/lee1996_shielding.dat``.
+With pd_fac=True:
 
-The Lee tables carry a fourth curve, theta_dust(Av), for continuum extinction of the CO band.  It is loaded but not applied: the KIDA network already supplies its own ``exp(-gamma*Av)`` dust term for the same reaction, and applying both would attenuate twice.  
+    k(H2) = alpha * theta_H2(N_H2)
+    k(CO) = alpha * theta_CO(N_CO) * theta_H2CO(N_H2) * theta_dust(Av)
 
+These rates replace the PDfac-based rates, following MAGICKAL.
+Av is derived from the spectral radiation spline.
+In both cases, alpha is read from the reaction network.
 
 Interpolation
 -------------
